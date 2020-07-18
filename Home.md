@@ -7,9 +7,9 @@
 
 
 ## Navigation
-* Basic information
-* Common Mistakes
-* Interesting Agile Methods
-* New Frameworks ideas 
+* [Basic information]()
+* [Common Mistakes]()
+* [Interesting Agile Methods]()
+* [New Frameworks Ideas]()
  
 
