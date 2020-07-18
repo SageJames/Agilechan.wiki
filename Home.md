@@ -1,1 +1,4 @@
-Welcome to the Agilechan wiki!
+..██..
+‹(•¿•)›
+..(█) .. Welcome to the Agilechan wiki!
+../ I.
